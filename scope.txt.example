@@ -1,0 +1,3 @@
+# Only targets you are authorized to scan
+127.0.0.1
+scanme.nmap.org

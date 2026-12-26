@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+scope.txt
+scan.log
+report.md
+report.html
+listeners.json
+*.exe
+bin/
+obj/
+.vs/
