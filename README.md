@@ -44,7 +44,7 @@ banner grabbing, passive OSINT, and optional local AI advice via Ollama.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/port-scanner-v2.git
+git clone https://github.com/bilal1-png/port-scanner-v2.git
 cd port-scanner-v2
 python -m venv .venv
 # Windows: .venv\Scripts\activate
